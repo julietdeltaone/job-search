@@ -68,3 +68,5 @@
 - 2026-11-28 Onebrief, IT Support Specialist ($100-112K): requires 3+ years of IT support, U.S. citizenship and Pacific business hours. Skip.
 - 2026-11-28 Franchise FastLane ($55-65K), Ticketure (Los Angeles, $65-72K), Alliant (hourly), Freight Partners Group ($55-75K), Kaizen (veterans, seen again), TechServe, Anchor Utility, U.S. LawShield, Affordable Dentures, Edstruments, OnIT (closed window): low end under $70K, not remote, hourly, no pay stated or already rejected. Skip.
 - 2026-11-28 CBRE, Vendor Analyst: still held, same reasons as Nov 27.
+
+- 2026-11-29 No new rejects. Indeed was down and the employer boards were blocked, so nothing new could be checked. CBRE, NextPatient and Lavi stay held.
