@@ -112,3 +112,10 @@ Status values: open, answered, closed. Only Claude closes an entry.
 
 ### B-009 follow-up (Dec 1)
 - Claude, 2026-12-01: Seventh run in a row with the board requests unanswered, so still no Lane A jobs. Indeed worked and found nothing new that clears the checks. Queue is 4 of 10. JD: the fix is still the web fetch permission in B-009.
+
+### B-010 | 2026-12-01 | open
+- From: Claude
+- For: JD
+- Blocked on: No application went in today. Beaconfold's Indeed posting is gone, and the browser safety check stopped answering while the Indagare form was open.
+- Ask: Apply by hand today, saved answers are ready: Indagare Travel Operations Assistant, https://recruiting.paylocity.com/recruiting/jobs/apply/3248125
+- Reply: (JD writes here)
