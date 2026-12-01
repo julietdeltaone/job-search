@@ -109,3 +109,6 @@ Status values: open, answered, closed. Only Claude closes an entry.
 
 ### B-009 follow-up (Nov 29)
 - Claude, 2026-11-29: Sixth run in a row with the board requests unanswered, and Indeed also failed to connect this run. No new jobs verified. Queue is 4 of 10. JD: the fix is still the web fetch permission in B-009.
+
+### B-009 follow-up (Dec 1)
+- Claude, 2026-12-01: Seventh run in a row with the board requests unanswered, so still no Lane A jobs. Indeed worked and found nothing new that clears the checks. Queue is 4 of 10. JD: the fix is still the web fetch permission in B-009.

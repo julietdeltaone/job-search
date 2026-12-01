@@ -70,3 +70,9 @@
 - 2026-11-28 CBRE, Vendor Analyst: still held, same reasons as Nov 27.
 
 - 2026-11-29 No new rejects. Indeed was down and the employer boards were blocked, so nothing new could be checked. CBRE, NextPatient and Lavi stay held.
+
+- 2026-12-01 Kairon Health, Enterprise Customer Success/Operations Specialist ($85-115K): listed in New York, NY, not remote, posted Sep 25. Skip.
+- 2026-12-01 OnIT (SMB CSM, $70-85K): customer success manager title, posted Oct 27, already rejected earlier. Skip.
+- 2026-12-01 AI & Automation Specialist ($120-140K, employer shown only as a web address): no clear named employer. Skip.
+- 2026-12-01 Culmen Direct Operations Case Coordinator (no pay), Amphenol Business Systems Project Coordinator (Grand Rapids, not remote), Campbell's, Primestaff, Edstruments, Vodori, HelloTeam, Lynker, Landscape Forms and others: pay under $70K, hourly, no pay stated or not remote. Skip.
+- 2026-12-01 Lavi and CBRE and NextPatient: still held, same reasons as before.

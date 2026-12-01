@@ -40,3 +40,10 @@
 - Indagare and Vetcove still show in web search. Beaconfold and Optum could not be found by title (same as prior runs). All four stay Found. Stage 2 checks at the form.
 - Leads list was already empty. NextPatient, Lavi and CBRE stay held (B-008, B-005, rejected.md).
 - Queue is still 4 of 10 (3 Lane B, 1 Lane C). No Lane A job.
+
+## 2026-12-01 Stage 1 run (Claude, cloud)
+- Public board APIs (Greenhouse, Lever, Ashby) were blocked a seventh run (permission prompt unanswered, unattended). No workaround used. See B-009.
+- Indeed worked this run. Searched operations coordinator, onboarding, customer success associate, program coordinator, project coordinator, implementation. Nothing new clears every check.
+- Vetcove, Indagare, Beaconfold and Optum could not be found by title (same as prior runs). They stay Found. Stage 2 checks at the form.
+- Leads list was already empty. NextPatient, Lavi and CBRE stay held (B-008, B-005, rejected.md).
+- Queue is still 4 of 10 (3 Lane B, 1 Lane C). No Lane A job.
