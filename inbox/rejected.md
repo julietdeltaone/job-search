@@ -76,3 +76,5 @@
 - 2026-12-01 AI & Automation Specialist ($120-140K, employer shown only as a web address): no clear named employer. Skip.
 - 2026-12-01 Culmen Direct Operations Case Coordinator (no pay), Amphenol Business Systems Project Coordinator (Grand Rapids, not remote), Campbell's, Primestaff, Edstruments, Vodori, HelloTeam, Lynker, Landscape Forms and others: pay under $70K, hourly, no pay stated or not remote. Skip.
 - 2026-12-01 Lavi and CBRE and NextPatient: still held, same reasons as before.
+
+- 2026-12-02 Sheridan Mailing Operations Coordinator, Safariland Account Specialist, Open Practice Solutions Billing Support, HelloTeam, Anchor Utility, U.S. LawShield (no pay stated); Toggl ($60K, Cleveland), AxisCare (Waco, TX), Lynker, MammoLink, Edstruments, Ren Ai, Business Education In Science, Patriot Growth, USET, Fortress, Tasso (pay under $70K, hourly or not remote). Skip.
