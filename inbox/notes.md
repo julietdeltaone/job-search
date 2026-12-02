@@ -54,3 +54,6 @@
 - Indagare, Vetcove, Optum and Beaconfold could not be found by title (same as prior runs). Beaconfold was reported gone on Dec 1 at the form. All four stay Found. Stage 2 checks at the form.
 - Leads list was already empty. Open blockers are all addressed to JD (B-006, B-009, B-010), nothing to close.
 - Queue is still 4 of 10 (3 Lane B, 1 Lane C). No Lane A job.
+
+## 2026-12-02 Retired
+- Tracker moved to the Command Center Data sheet. Luna researches into Job Leads, Claude verifies and files into Jobs, Atlas builds the Work section. This repo is read-only history.

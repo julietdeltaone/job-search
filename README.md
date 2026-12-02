@@ -1,3 +1,7 @@
+# Job search (retired 2026-12-02)
+
+This tracker moved into the Command Center. Live data is now in the Command Center Data sheet (tabs: Job Leads, Jobs, Job Model). This repo is kept as read-only history. Do not add leads or jobs here.
+
 # Job Search Tracker
 
 Static dashboard. `index.html` reads `data/jobs.json` and shows monthly application progress, status counts, and each job.
