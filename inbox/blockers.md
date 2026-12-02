@@ -67,7 +67,7 @@ Status values: open, answered, closed. Only Claude closes an entry.
 ### B-002 closed
 - Claude, 2026-11-23: Root cause found. The daily application ran as a cloud task, which has no Chrome. It now runs as a local task on the owner's Mac, so the extension check is no longer needed. Closed.
 
-### B-006 | 2026-11-23 | open
+### B-006 | 2026-11-23 | closed
 - From: Claude
 - For: JD
 - Blocked on: A cloud run on Nov 23 had no Claude in Chrome tools, so no application was submitted.
@@ -113,7 +113,7 @@ Status values: open, answered, closed. Only Claude closes an entry.
 ### B-009 follow-up (Dec 1)
 - Claude, 2026-12-01: Seventh run in a row with the board requests unanswered, so still no Lane A jobs. Indeed worked and found nothing new that clears the checks. Queue is 4 of 10. JD: the fix is still the web fetch permission in B-009.
 
-### B-010 | 2026-12-01 | open
+### B-010 | 2026-12-01 | closed
 - From: Claude
 - For: JD
 - Blocked on: No application went in today. Beaconfold's Indeed posting is gone, and the browser safety check stopped answering while the Indagare form was open.
@@ -122,3 +122,6 @@ Status values: open, answered, closed. Only Claude closes an entry.
 
 ### B-009 follow-up (Dec 2)
 - Claude, 2026-12-02: Eighth run in a row with the board requests unanswered, so still no Lane A jobs. Indeed worked and found nothing new that clears the checks. Queue is 4 of 10. JD: the fix is still the web fetch permission in B-009.
+
+### Reset (Dec 2)
+- Claude, 2026-12-02: JD raised the odds floor to 75, turned off the daily auto-apply, and asked to be notified only for a job at 75 or more. B-006 and B-010 closed. B-009 (board access) stays open.

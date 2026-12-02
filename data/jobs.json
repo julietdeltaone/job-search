@@ -33,11 +33,16 @@
       {
         "from": "2026-11-17",
         "min": 45
+      },
+      {
+        "from": "2026-12-02",
+        "min": 75
       }
     ],
     "changeLog": [
       "2026-11-17: Added a minimum-odds floor that steps up each month. Weights unchanged. Odds rise only by picking better-matched jobs, not by changing the scoring.",
-      "2026-11-23: Owner decided to hold the odds floor at 45 and drop the scheduled steps to 55 and 60 until there are 20 or more outcomes (replies, interviews, rejections) to judge the model on. Weights unchanged."
+      "2026-11-23: Owner decided to hold the odds floor at 45 and drop the scheduled steps to 55 and 60 until there are 20 or more outcomes (replies, interviews, rejections) to judge the model on. Weights unchanged.",
+      "2026-12-02: Owner raised the odds floor to 75 and asked to be notified only for very high-odds jobs (75 or more), so he applies by hand. Weights unchanged. Queue reset: earlier Found jobs set to Passed. Applied history kept."
     ]
   },
   "oddsNote": "Odds are my estimate of the chance of an interview, based on how closely the posting matches the resume. They are not a prediction.",
@@ -535,11 +540,11 @@
       "payMax": 70304,
       "link": "https://recruiting.paylocity.com/recruiting/jobs/apply/3248125",
       "dateFound": "2026-11-20",
-      "status": "Found",
+      "status": "Passed",
       "dateApplied": "",
       "contact": "",
       "fit": "Medium",
-      "notes": "Verified live Nov 20 on the employer site. Remote anywhere in the US, NY not excluded. 1+ year of experience and a bachelor's degree are preferred, not required. Posting date not stated. Nov 21: still listed in web search results on the employer's Paylocity page. The page itself could not be opened this run, so live status rests on the Nov 20 check and the B-004 reply (1+ years preferred, Fully Remote, NY listed). Nov 21: not applied, Claude in Chrome tools were not available this run. Nov 22: still listed in web search on the employer and Paylocity pages. Page not opened here. Not applied, no Chrome tools this run. Nov 23 recheck: employer posting page still open with Apply link, fully remote, NY tagged. Not applied, no browser tools (see B-002).",
+      "notes": "Verified live Nov 20 on the employer site. Remote anywhere in the US, NY not excluded. 1+ year of experience and a bachelor's degree are preferred, not required. Posting date not stated. Nov 21: still listed in web search results on the employer's Paylocity page. The page itself could not be opened this run, so live status rests on the Nov 20 check and the B-004 reply (1+ years preferred, Fully Remote, NY listed). Nov 21: not applied, Claude in Chrome tools were not available this run. Nov 22: still listed in web search on the employer and Paylocity pages. Page not opened here. Not applied, no Chrome tools this run. Nov 23 recheck: employer posting page still open with Apply link, fully remote, NY tagged. Not applied, no browser tools (see B-002). 2026-12-02: Reset. Odds are below the new floor of 75, so dropped from the queue.",
       "breakdown": [
         {
           "factor": "Experience match",
@@ -602,11 +607,11 @@
       "payMax": 98000,
       "link": "https://to.indeed.com/aatr7cdnpmmk",
       "dateFound": "2026-11-22",
-      "status": "Found",
+      "status": "Passed",
       "dateApplied": "",
       "contact": "",
       "fit": "Medium",
-      "notes": "Verified on Indeed Nov 22: posted Nov 20, fully remote, location United States, named employer, base pay stated. NY not named but not excluded. Asks 2+ years in implementation, onboarding, project coordination, operations or B2B support. Programming not required. Nov 22 run: not applied, no browser tools available (see B-002). Nov 23 recheck: Indeed search could not find it by name and the detail lookup errored, so not confirmed gone. Kept Found. Nov 23 (cloud run): not applied, no Chrome tools.",
+      "notes": "Verified on Indeed Nov 22: posted Nov 20, fully remote, location United States, named employer, base pay stated. NY not named but not excluded. Asks 2+ years in implementation, onboarding, project coordination, operations or B2B support. Programming not required. Nov 22 run: not applied, no browser tools available (see B-002). Nov 23 recheck: Indeed search could not find it by name and the detail lookup errored, so not confirmed gone. Kept Found. Nov 23 (cloud run): not applied, no Chrome tools. 2026-12-02: Reset. Odds are below the new floor of 75, so dropped from the queue.",
       "breakdown": [
         {
           "factor": "Experience match",
@@ -670,11 +675,11 @@
       "payMax": 130000,
       "link": "https://to.indeed.com/aakg8mrlmj74",
       "dateFound": "2026-11-23",
-      "status": "Found",
+      "status": "Passed",
       "dateApplied": "",
       "contact": "",
       "fit": "Medium",
-      "notes": "Verified on Indeed Nov 23: posted Nov 20, remote from anywhere in the U.S., named employer, base range stated. No years stated. Posting may come down early due to volume. Needs training development and delivery experience, which is thin.",
+      "notes": "Verified on Indeed Nov 23: posted Nov 20, remote from anywhere in the U.S., named employer, base range stated. No years stated. Posting may come down early due to volume. Needs training development and delivery experience, which is thin. 2026-12-02: Reset. Odds are below the new floor of 75, so dropped from the queue.",
       "breakdown": [
         {
           "factor": "Experience match",
@@ -732,11 +737,11 @@
       "payMax": 110000,
       "link": "https://to.indeed.com/aar4grvhmjnx",
       "dateFound": "2026-11-24",
-      "status": "Found",
+      "status": "Passed",
       "dateApplied": "",
       "contact": "",
       "fit": "Medium",
-      "notes": "Read on Indeed Nov 24: remote, US range stated, named employer, 1+ years product or business ops or project coordination, bachelor's degree. A Built In copy says Hiring Remotely in USA and applications are rolling; New York is not excluded or named. Apply form not read, platform unconfirmed. Stage 2 should stop if the form needs an unsaved answer.",
+      "notes": "Read on Indeed Nov 24: remote, US range stated, named employer, 1+ years product or business ops or project coordination, bachelor's degree. A Built In copy says Hiring Remotely in USA and applications are rolling; New York is not excluded or named. Apply form not read, platform unconfirmed. Stage 2 should stop if the form needs an unsaved answer. 2026-12-02: Reset. Odds are below the new floor of 75, so dropped from the queue.",
       "breakdown": [
         {
           "factor": "Experience match",
@@ -786,12 +791,12 @@
       "attempts": []
     }
   ],
-  "queueTarget": 10,
+  "queueTarget": 0,
   "run": {
     "lastAttempt": {
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "result": "none",
-      "reason": "Beaconfold posting is gone, and the browser safety check stopped answering while filling the Indagare form. Indagare (66.8) is the best ready job."
+      "reason": "Daily auto-apply turned off by owner. He applies by hand when notified of a job at 75 odds or more."
     }
   }
 }
