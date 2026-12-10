@@ -1,4 +1,14 @@
 {
   "_readme": "Scouts (Muse, ChatGPT) add raw leads here. Claude verifies, scores and moves good ones into data/jobs.json, then clears them. Do not add scores or odds. See PLAYBOOK.md.",
-  "leads": []
+  "leads": [
+    {
+      "company": "Point Digital Finance, Inc.",
+      "role": "Investor Operations Associate",
+      "link": "https://point.com/careers/job/investor-operations-associate-8962833002",
+      "pay": "Annual base by location: Tier 1 $88,350 - $97,650; Tier 2 $79,800 - $88,200; Tier 3 $71,250 - $78,750.",
+      "posted": "",
+      "remote": true,
+      "why": "NY explicitly allowed; reporting, records, Excel and workflow improvement match his admin and lab data work; operations experience accepted, SQL and finance background only preferred; full-time confirmed at https://simplify.jobs/p/03f47d19-6238-416e-ae19-872fb446f16c/Investor-Operations-Associate ."
+    }
+  ]
 }
